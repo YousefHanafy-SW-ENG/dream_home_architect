@@ -3,16 +3,36 @@ Dream Home Architect
 
 Dream Home Architect is an open-source Flutter application that showcases **AI-generated user interfaces** using **GenUI** and **Firebase AI Logic**.The app allows users to describe a room or interior design idea, and the AI responds by generating **actual Flutter UI widgets** such as layout options, mood boards, color palettes, furniture suggestions, budget breakdowns, and more.
 
-All UI elements are produced dynamically through GenUI’s function-driven architecture, using a custom widget catalog designed specifically for interior design.
+All UI elements are produced dynamically through GenUI’s function-driven architecture, using a custom widget catalog created specifically for interior design.
+
+Firebase Setup (Required)
+-------------------------
+
+This project uses **Firebase AI Logic**, so Firebase setup is required before running the app.
+
+You must:
+
+1.  Create a Firebase project
+    
+2.  Enable **Firebase AI Logic API**
+    
+3.  Add an iOS/Android/Web app to Firebase
+    
+4.  flutterfire configure
+    
+5.  Make sure your generated **firebase\_options.dart** is placed correctly
+    
+
+For a full walkthrough, follow this video tutorial:[https://youtu.be/nWr6eZKM6no?si=yyXM3\_VEu6rS89d0](https://youtu.be/nWr6eZKM6no?si=yyXM3_VEu6rS89d0)
 
 What the Project Currently Includes
 -----------------------------------
 
-*   Full integration with GenUI and Firebase AI Logic
+*   Integration with GenUI and Firebase AI Logic
     
-*   A conversational interface where AI generates UI instead of text
+*   A conversational interface where the AI generates UI instead of plain text
     
-*   Custom widget catalog including:
+*   A custom widget catalog including:
     
     *   RoomSummaryCard
         
@@ -36,55 +56,53 @@ What the Project Currently Includes
         
     *   RoomPhoto
         
-*   Data-bound interactive inputs (chips, sliders, text inputs)
+*   Data-bound interactive inputs (chips, sliders, text fields)
     
-*   Smooth scroll-based chat interface
+*   Asset-based mood board image support
     
-*   Support for asset-based image mood boards
+*   Smooth, scroll-based chat interface
     
-*   A structured system prompt that guides the AI through the design workflow
+*   A structured system prompt guiding the interior design assistant
     
 
 What We Are Working On
 ----------------------
 
-We plan to continue expanding the project with:
+Ongoing and planned improvements include:
 
-*   Additional interior design widgets
+*   More interior design widgets
     
-*   Smarter room constraint handling (lighting, layout logic, spacing rules)
+*   Smarter layout strategies based on room dimensions
     
-*   Support for generating exportable design summaries
+*   Exportable design summaries (PDF/JSON)
     
-*   Improved moodboard asset sets
+*   Improved moodboard image library
     
-*   Optional local model support (where possible)
+*   Multi-room design flows
     
-*   Multi-room / full-apartment design flows
+*   Better error handling
     
-*   A public demo version
-    
-*   Better error handling and model fallback behavior
+*   Optional offline model support (where possible)
     
 
 Contribute
 ----------
 
-Contributions are welcome and encouraged.
+Contributions are welcome.
 
-If you want to help:
+You can help by:
 
-*   Add new widgets
+*   Adding new widgets to the catalog
     
-*   Improve UI rendering logic
+*   Improving rendering logic
     
-*   Enhance the design prompt
+*   Enhancing the AI prompt
     
-*   Expand the widget catalog
+*   Adding assets or example designs
     
-*   Add sample assets
+*   Fixing bugs and improving stability
     
-*   Report bugs or optimize performance
+*   Opening issues and proposing new features
     
 
-Feel free to fork the repository, open issues, or submit pull requests.Your ideas and improvements can directly shape the future of Dream Home Architect.
+Feel free to fork the repository and submit pull requests.Your contributions help shape the future of Dream Home Architect.
