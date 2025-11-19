@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "180467521332",
+    "project_id": "dreamhome-62de5",
+    "storage_bucket": "dreamhome-62de5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180467521332:android:7e4e2e12e51d27842df761",
+        "android_client_info": {
+          "package_name": "com.example.dream_home_architect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyiP9PATHizqHFMFM_GZ53kVwqtjRX6Nc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
